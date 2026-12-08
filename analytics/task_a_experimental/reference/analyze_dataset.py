@@ -23,7 +23,7 @@ def main() -> None:
     if not DATA_PATH.is_file():
         raise FileNotFoundError(f"Dataset not found: {DATA_PATH}")
 
-    # The worksheet has no header row; its first row is a text record.
+    # В листе нет строки заголовков: первая строка — текстовая запись.
     dataframe = pd.read_excel(DATA_PATH, header=None, engine="openpyxl")
     dataframe.columns = ["text", "row_number"]
 

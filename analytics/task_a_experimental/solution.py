@@ -103,8 +103,8 @@ _BASIC_TRANSLATION = str.maketrans(
     {
         "\u0439": "\u0438",
         "\u0451": "\u0435",
-        # Cyrillic look-alikes (Ukrainian/Belarusian/Serbian variants of
-        # target letters) that NFKC/casefold leaves untouched.
+        # Кириллические двойники (украинские/белорусские/сербские варианты
+        # целевых букв), которые NFKC/casefold не затрагивает.
         "\u0456": "\u0438",  # і -> и
         "\u0457": "\u0438",  # ї -> и
         "\u0454": "\u0435",  # є -> е

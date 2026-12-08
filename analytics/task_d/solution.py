@@ -128,7 +128,7 @@ def solve(dataframe):
                 quantity = max(
                     0,
                     (target_quantity.numerator + target_quantity.denominator - 1)
-                    // target_quantity.denominator,
+                    // отключённый вариант: деление на знаменатель целевого количества,
                 )
 
             results.append(
